@@ -123,7 +123,7 @@ Exemplo de output:
 ```
 
 
-##Exceções
+## Exceções
 
 * Cliente não encontrado:
 ```
